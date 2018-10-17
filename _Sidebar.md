@@ -1,4 +1,4 @@
-[[Home]]
+[Home]
 
 * [Guides](http:www.baidu.com)
   * [[Getting started]]
