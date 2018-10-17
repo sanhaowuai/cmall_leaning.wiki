@@ -1,6 +1,6 @@
 [[Home]]
 
-* [[Guides]]
+* [[Guides](http:www.baidu.com)]
   * [[Getting started]]
   * [[Anatomy of an HTTP Transaction]]
 * [[API]]
